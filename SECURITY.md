@@ -16,6 +16,7 @@ Repositories covered:
 - [filecoin-services](https://github.com/FilOzone/filecoin-services) (FWSS, ServiceProviderRegistry)
 - [pdp](https://github.com/FilOzone/pdp) (PDPVerifier)
 - [filecoin-pay](https://github.com/FilOzone/filecoin-pay) (Filecoin Pay)
+- [filecoin-pin](https://github.com/FilOzone/filecoin-pin) (Filecoin Pin)
 - [synapse-sdk](https://github.com/FilOzone/synapse-sdk) (Synapse SDK)
 - [SessionKeyRegistry](https://github.com/FilOzone/SessionKeyRegistry)
 - [dealbot](https://github.com/FilOzone/dealbot)
